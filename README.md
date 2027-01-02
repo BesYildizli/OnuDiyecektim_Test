@@ -4,7 +4,7 @@
 
 İki kişilik kelime tahmin oyunu. 5 gizli cevabı arkadaşından önce bul.
 
-## [⬇ Android için indir (0.25, 5 MB)](https://github.com/BesYildizli/OnuDiyecektim_Test/raw/main/OnuDiyecektim.apk)
+## [⬇ Android için indir (0.26, 5 MB)](https://github.com/BesYildizli/OnuDiyecektim_Test/raw/main/OnuDiyecektim.apk)
 
 ## [▶ iPhone'da oyna](https://besyildizli.github.io/OnuDiyecektim_Test/oyna/)
 
@@ -19,6 +19,11 @@ Safari'de aç, Paylaş → "Ana Ekrana Ekle" de. iPhone ve Android karşılıkl�
 **Arkadaşınla oynamak için:** Biriniz "Arkadaşınla oyna"dan oda kursun, diğeriniz kodu yazsın ya da QR kareyi okutsun.
 
 ## Yenilikler
+
+**0.26 · Tanıtım ve rumuz**
+- İlk açılışta kısa bir tanıtım ve pratik maçı var: yeni başlayan hemen öğreniyor.
+- Artık bir rumuz seçiyorsun; rakibin bu adı görüyor.
+- Birkaç soruyu daha anlaşılır hale getirdik.
 
 **0.25 · Daha akıcı iPhone**
 - iPhone'da oyun açılınca klavye kendiliğinden geliyor, artık dokunmana gerek yok.
